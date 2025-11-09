@@ -1,0 +1,29 @@
+{
+  "short_name": "ChatApp",
+  "name": "ChatApp - Real-time Messaging",
+  "description": "Modern real-time chat application with direct messaging and group chats",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "logo192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#667eea",
+  "background_color": "#f5f7fa",
+  "categories": ["social", "messaging"],
+  "orientation": "portrait"
+}
